@@ -1,0 +1,35 @@
+# 密钥与令牌（绝对不能提交）
+.env
+*.api_token
+run.sh
+env.example.local
+
+# 真实密钥的任何残留
+*secret*
+*credential*
+
+# 数据库（含私人数据）
+*.db
+*.sqlite
+*.sqlite3
+
+# 个人配置与真实身份
+config.yaml
+config.local.yaml
+
+# 运行时产物
+__pycache__/
+*.pyc
+*.log
+*.bin
+
+# 图片素材（参考图含私人形象）
+role_reference*.png
+avatar*.png
+*.mp3
+
+# 系统与编辑器
+.DS_Store
+.idea/
+.vscode/
+.workbuddy/

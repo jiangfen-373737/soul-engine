@@ -1,0 +1,4 @@
+openai>=1.40          # LLM SDK（DeepSeek OpenAI 兼容接口）
+fastapi>=0.110        # 后端框架
+uvicorn>=0.29         # ASGI 服务器
+PyYAML>=6.0           # 配置读取（可选）

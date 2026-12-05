@@ -1,0 +1,27 @@
+# 配置示例 · 所有密钥通过环境变量注入，切勿提交真实值
+# 复制为 config.yaml 后填入自己的值，config.yaml 已在 .gitignore 中
+
+llm:
+  provider: "deepseek"
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-v4-pro"
+  temperature: 0.9
+  api_key: "${DEEPSEEK_API_KEY}"    # 从环境变量读取
+
+tts:
+  provider: "minimax"
+  api_url: "https://api.minimaxi.com/v1/t2a_v2"
+  api_key: "${MINIMAX_API_KEY}"     # 从环境变量读取
+  voice_id: "${MINIMAX_VOICE_ID}"   # 自定义声线 ID，自行申请
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  api_token: "${API_TOKEN}"         # 首次启动自动生成，见 run.sh.example
+
+memory:
+  db_path: "memory.db"
+  history_window: 40
+
+# 注意：本仓库为脱敏展示版本，人设、私人关系设定均已移除。
+# 原项目为个人用途，公开版本仅展示架构设计思想。
